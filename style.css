@@ -2,7 +2,13 @@
 * {
     box-sizing: border-box;
 }
-body {
+@font-face {
+  font-family: 'Cubic 11';
+  src: url('https://jsdelivr.net') format('woff2');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+    body {
     margin: 0;
     padding: 30px 15px;
     min-height: 100vh;
